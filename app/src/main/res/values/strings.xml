@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Screen Recorder</string>
+    <string name="tile_label_idle">Screen Recorder</string>
+    <string name="tile_label_recording">Recording…</string>
+    <string name="tile_label_paused">Paused</string>
+    <string name="tile_label_countdown">Starting…</string>
+    <string name="tile_subtitle_idle">Tap to record</string>
+    <string name="tile_subtitle_active">Tap to stop</string>
+
+    <string name="notification_channel_recording_name">Recording Controls</string>
+    <string name="notification_channel_recording_desc">Ongoing screen recording timer and Pause/Stop actions</string>
+    <string name="notification_channel_countdown_name">Countdown</string>
+    <string name="notification_channel_countdown_desc">3-second countdown alert before recording begins</string>
+    <string name="notification_title_countdown">Starting in %1$d…</string>
+    <string name="notification_text_countdown">Tap Stop to cancel</string>
+    <string name="notification_title_recording">Recording screen</string>
+    <string name="notification_title_paused">Recording paused</string>
+    <string name="notification_title_saving">Saving to Gallery…</string>
+    <string name="notification_action_pause">Pause</string>
+    <string name="notification_action_resume">Resume</string>
+    <string name="notification_action_stop">Stop</string>
+
+    <string name="header_privacy_badge">Offline · Private</string>
+    <string name="header_subtitle">Saved locally to Movies/MyScreenRecorder</string>
+
+    <string name="status_ready">Ready</string>
+    <string name="status_countdown">Starting in %1$d</string>
+    <string name="status_recording">Recording</string>
+    <string name="status_paused">Paused</string>
+    <string name="status_saving">Saving…</string>
+    <string name="status_ready_hint">Zero internet access. Controls stay in your notification bar.</string>
+    <string name="status_active_hint">Use the notification bar or Quick Panel to control recording.</string>
+
+    <string name="action_start_recording">Start Recording</string>
+    <string name="action_stop_recording">Stop Recording</string>
+    <string name="action_cancel_countdown">Cancel</string>
+    <string name="action_pause">Pause</string>
+    <string name="action_resume">Resume</string>
+    <string name="action_dismiss">Dismiss</string>
+
+    <string name="section_video_quality">Video Quality</string>
+    <string name="label_resolution">Resolution</string>
+    <string name="resolution_720p">720p</string>
+    <string name="resolution_1080p">1080p</string>
+    <string name="label_frame_rate">Frame Rate</string>
+    <string name="fps_30">30 FPS</string>
+    <string name="fps_60">60 FPS</string>
+    <string name="label_bitrate_summary">%1$d Mbps · H.264 / AAC</string>
+
+    <string name="section_audio_source">Audio Source</string>
+    <string name="audio_internal">Internal</string>
+    <string name="audio_internal_desc">Device media &amp; games</string>
+    <string name="audio_mic">Mic</string>
+    <string name="audio_mic_desc">Voice microphone</string>
+    <string name="audio_both">Both</string>
+    <string name="audio_both_desc">Mixed device + mic</string>
+    <string name="audio_mute">Mute</string>
+    <string name="audio_mute_desc">Video only</string>
+
+    <string name="section_preferences">Recording Behavior</string>
+    <string name="label_countdown">3-second countdown</string>
+    <string name="desc_countdown">Show countdown in notification with gentle pulse</string>
+
+    <string name="tip_quick_panel_title">Add to Samsung Quick Panel</string>
+    <string name="tip_quick_panel_body">Swipe down twice to open Quick Panel → tap Edit (pencil) → drag \"Screen Recorder\" from Available buttons into your panel for one-tap recording.</string>
+
+    <string name="msg_saved_to_gallery">Saved to Movies/MyScreenRecorder</string>
+    <string name="msg_cancelled">Recording cancelled</string>
+    <string name="msg_mic_denied_fallback">Microphone permission denied — recording without mic audio.</string>
+    <string name="msg_mic_permission_needed">Allow microphone permission to capture voice audio.</string>
+    <string name="msg_notif_permission_needed">Allow notifications so Pause and Stop controls stay visible while recording.</string>
+    <string name="msg_capture_denied">Screen capture permission was not granted.</string>
+    <string name="msg_projection_revoked">Recording stopped and saved after screen capture ended.</string>
+    <string name="msg_recording_empty">No video frames were captured. The empty file was removed.</string>
+    <string name="msg_recording_error">Could not complete recording: %1$s</string>
+    <string name="msg_internal_audio_hint">Some apps block internal audio capture and will record silently.</string>
+
+    <string name="cd_app_logo">Screen Recorder</string>
+    <string name="cd_privacy_shield">Privacy protection indicator</string>
+    <string name="cd_quick_panel_tip">Quick Panel setup tip</string>
+    <string name="cd_dismiss_message">Dismiss status message</string>
+    <string name="cd_countdown_toggle">Toggle 3-second countdown</string>
+    <string name="cd_recording_indicator">Live recording status indicator</string>
+    <string name="cd_audio_internal">Internal device audio</string>
+    <string name="cd_audio_mic">Microphone audio</string>
+    <string name="cd_audio_both">Internal and microphone audio mixed</string>
+    <string name="cd_audio_mute">Muted video only</string>
+</resources>

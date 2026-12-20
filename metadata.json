@@ -1,0 +1,6 @@
+{
+  "name": "Screen Recorder",
+  "description": "Lightweight, privacy-first native screen recorder for Samsung Galaxy with Quick Panel tile, internal and mic audio mixing, and zero internet access.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
